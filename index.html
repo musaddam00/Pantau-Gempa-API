@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Info Gempa BMKG</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>🌏 Info Gempa BMKG</h1>
+        <p>Data gempa terkini dari Badan Meteorologi, Klimatologi, dan Geofisika</p>
+    </header>
+
+    <main>
+        <!-- Gempa Terbaru -->
+        <section>
+            <h2>Gempa Terbaru</h2>
+            <div id="gempa-terbaru" class="card-utama">Memuat data...</div>
+        </section>
+
+        <!-- 15 Gempa Terakhir -->
+        <section>
+            <div class="section-header">
+                <h2>15 Gempa Terakhir</h2>
+                <button id="btnRefresh">🔄 Refresh</button>
+            </div>
+            <div id="loader">Memuat data...</div>
+            <div id="gempa-list" class="grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sumber data: <a href="https://bmkg.go.id" target="_blank">BMKG.go.id</a></p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

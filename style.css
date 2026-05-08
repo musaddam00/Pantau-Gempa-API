@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  background: #c0392b;
+  color: white;
+  padding: 1.2rem 1.5rem;
+  text-align: center;
+}
+header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+header p {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* MAIN */
+main {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+section h2 {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-left: 3px solid #c0392b;
+  padding-left: 8px;
+}
+
+/* SECTION HEADER */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+.section-header h2 {
+  margin-bottom: 0;
+}
+
+/* REFRESH BUTTON */
+#btnRefresh {
+  padding: 6px 14px;
+  background: white;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+#btnRefresh:hover {
+  background: #c0392b;
+  color: white;
+}
+
+/* CARD UTAMA */
+.card-utama {
+  background: white;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  border-left: 5px solid #c0392b;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.card-utama .magnitude {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #c0392b;
+}
+.card-utama .lokasi {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 6px 0 4px;
+}
+.card-utama .detail {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.7;
+}
+.card-utama .potensi {
+  margin-top: 8px;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+.potensi.tsunami {
+  background: #fdecea;
+  color: #c0392b;
+}
+.potensi.aman {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+/* CARD KECIL */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  border-top: 3px solid #e0e0e0;
+  transition: border-color 0.2s;
+}
+.card:hover {
+  border-top-color: #c0392b;
+}
+.card .mag {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #c0392b;
+}
+.card .mag span {
+  font-size: 0.75rem;
+  font-weight: normal;
+  color: #999;
+}
+.card .lok {
+  font-size: 0.82rem;
+  font-weight: bold;
+  margin: 4px 0 2px;
+  line-height: 1.4;
+}
+.card .info {
+  font-size: 0.78rem;
+  color: #777;
+  line-height: 1.6;
+}
+
+/* LOADER */
+#loader {
+  text-align: center;
+  color: #999;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.8rem;
+  color: #999;
+  margin-top: 1rem;
+}
+footer a {
+  color: #c0392b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
